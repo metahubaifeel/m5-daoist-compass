@@ -1,0 +1,12 @@
+.pio/
+.vscode/
+__pycache__/
+*.pyc
+
+# Local secrets
+src/secrets.h
+.env
+
+# OS/editor noise
+.DS_Store
+Thumbs.db
